@@ -1,0 +1,13 @@
+Designator,Quantity,Value,Package,Manufacturer,MPN,Description
+"C2,C5",2,100nF 50V,0805,Samsung,CL21B104KBCNNNC,Ceramic capacitor 100nF 50V X7R 10% (equivalent OK)
+"C3,C4",2,22uF 25V,1206,Samsung,CL31A226KAHNNNE,Ceramic capacitor 22uF 25V X5R 10% (equivalent OK)
+C6,1,10uF 25V,1206,Samsung,CL31A106KAHNNNE,Ceramic capacitor 10uF 25V X5R 10% (equivalent OK)
+C7,1,220nF 50V,0805,Samsung,CL21B224KBFNNNE,Ceramic capacitor 220nF 50V X7R 10% (min 50V; equivalent OK)
+D1,1,SS34,SMA (DO-214AC),MDD,SS34,Schottky diode 40V 3A (equivalent OK)
+D4,1,BZT52C15,SOD-123,Diodes Inc,BZT52C15-7-F,Zener diode 15V 5% (do not substitute other voltage)
+L1,1,22uH,6x6mm shielded (SRN6045TA),Bourns,SRN6045TA-220M,"Power inductor 22uH, Isat >= 1A (equivalent 6045 shielded OK)"
+R1,1,191k 1%,0805,Yageo,RC0805FR-07191KL,Resistor 191k 1% (sets 12V output; do not substitute value)
+R2,1,10k 1%,0805,Yageo,RC0805FR-0710KL,Resistor 10k 1%
+R3,1,1k 1%,0805,Yageo,RC0805FR-071KL,Resistor 1k 1%
+"R4,R5",2,100k 1%,0805,Yageo,RC0805FR-07100KL,Resistor 100k 1%
+U3,1,MT3608,SOT-23-6,Aerosemi,MT3608,"Step-up converter 2A, FB 0.6V"
